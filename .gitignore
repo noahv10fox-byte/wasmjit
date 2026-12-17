@@ -1,2 +1,9 @@
+build/
+build-asan/
+tests/fixtures/
 wasmjit
-wasmjit_dbg
+test_wasmjit
+test_fuzz
+gen_fixtures
+*.o
+*.a

@@ -1,5 +1,3 @@
-}
-
 /* wasm parsing helpers */
 static size_t find_section(wasm_ctx_t *w, int id, size_t *start, size_t *end){
     size_t i=8;
